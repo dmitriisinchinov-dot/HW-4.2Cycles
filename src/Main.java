@@ -35,6 +35,17 @@ public class Main {
             money = money - 100;
             System.out.println(day);
         }
+        // Task 3 other
+        System.out.println("Task 3 other");
+        int cash = 2000;
+        for (int days = 1; cash > 0; days++) {
+            if (days % 5 == 0) {
+                continue;
+            }
+            cash = cash - 100;
+            System.out.println(days);
+        }
+
 
         // Task 4
         System.out.println("Task 4");
